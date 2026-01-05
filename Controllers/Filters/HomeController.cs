@@ -7,6 +7,7 @@ namespace EmployeeAuthADO.Controllers
     {
         public IActionResult Index()
         {
+            
             return Content("Home Page");
         }
 
