@@ -7,28 +7,58 @@ namespace EmployeeAuthADO.Controllers
     {
         public IActionResult Index()
         {
-            return View();
+            return Content("Home Page");
         }
 
-        // 🔐 ADMIN ONLY
+        // 🔐 ADMIN DASHBOARD (SESSION + ROLE)
+        [SessionCheck]
         [RoleDepartmentAuthorize(roleId: 1)]
         public IActionResult AdminDashboard()
         {
-            return View();
+            return Content(@"
+                <h2>Admin Dashboard</h2>
+                
+                <script>
+                    // ⏰ AUTO LOGOUT AFTER 1 MINUTE
+                    setTimeout(function () {
+                        window.location.href = '/Account/Logout';
+                    }, 60000);
+                </script>
+            ", "text/html");
         }
 
-        // 🔐 HR ONLY (HR Department = 1)
+        // 🔐 HR DASHBOARD (SESSION + ROLE + DEPARTMENT)
+        [SessionCheck]
         [RoleDepartmentAuthorize(roleId: 2, departmentId: 1)]
         public IActionResult HrDashboard()
         {
-            return View();
+            return Content(@"
+                <h2>HR Dashboard</h2>
+                <p>You will be logged out automatically after 1 minute.</p>
+
+                <script>
+                    setTimeout(function () {
+                        window.location.href = '/Account/Logout';
+                    }, 60000);
+                </script>
+            ", "text/html");
         }
 
-        // 🔐 EMPLOYEE ONLY
+        // 🔐 EMPLOYEE DASHBOARD (SESSION + ROLE)
+        [SessionCheck]
         [RoleDepartmentAuthorize(roleId: 3)]
         public IActionResult EmployeeDashboard()
         {
-            return View();
+            return Content(@"
+                <h2>Employee Dashboard</h2>
+                <p>You will be logged out automatically after 1 minute.</p>
+
+                <script>
+                    setTimeout(function () {
+                        window.location.href = '/Account/Logout';
+                    }, 60000);
+                </script>
+            ", "text/html");
         }
     }
 }

@@ -1,0 +1,9 @@
+understanding the working of accountcontroller.cs;
+aim of this file is emoloyee authentication system;
+MVC controller for - register , login, logout.
+called store procedure from ado.net
+
+now procedure :- db helper use for sqlConnection 
+register page get;
+register page post;
+now checking modelState

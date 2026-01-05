@@ -144,3 +144,4 @@
 /Users/ayushkumarjha/Desktop/EmployeeAuthADO/obj/Debug/net9.0/EmployeeAuthADO.pdb
 /Users/ayushkumarjha/Desktop/EmployeeAuthADO/obj/Debug/net9.0/EmployeeAuthADO.genruntimeconfig.cache
 /Users/ayushkumarjha/Desktop/EmployeeAuthADO/obj/Debug/net9.0/ref/EmployeeAuthADO.dll
+/Users/ayushkumarjha/Desktop/EmployeeAuthADO/obj/Debug/net9.0/EmployeeAuthADO.sourcelink.json

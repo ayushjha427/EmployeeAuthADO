@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EmployeeAuthADO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f378738da1e49fd61b165292a4b2455969fa0aad")]
 [assembly: System.Reflection.AssemblyProductAttribute("EmployeeAuthADO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EmployeeAuthADO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

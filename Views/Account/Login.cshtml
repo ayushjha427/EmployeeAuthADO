@@ -12,6 +12,14 @@ namespace EmployeeAuthADO.ViewModels
             </div>
 
             <div class="card-body">
+                <!-- 🔔 SESSION EXPIRED MESSAGE (ADDED) -->
+                @if (Context.Request.Query["message"] == "SessionExpired")
+                {
+                    <div class="alert alert-warning text-center">
+                        Session expired. Please login again.
+                    </div>
+                }
+
                 <form asp-action="Login" method="post">
 
                     <div class="mb-3">
@@ -23,7 +31,7 @@ namespace EmployeeAuthADO.ViewModels
                         <label>Password</label>
                         <input asp-for="Password" type="password" class="form-control" />
                     </div>
-
+<!-- ❌ INVALID LOGIN MESSAGE -->
                     @if (!ViewData.ModelState.IsValid)
                     {
                         <div class="text-danger mb-2">

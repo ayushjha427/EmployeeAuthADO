@@ -14,7 +14,7 @@ public static class PasswordHelper
                 KeyDerivationPrf.HMACSHA256,
                 iterationCount: 100000,
                 numBytesRequested: 32));
-
+            
         return $"{Convert.ToBase64String(salt)}|{hash}";
     }
 
